@@ -1,0 +1,28 @@
+{
+  "name": "MEST School - Math, English, Science & Technology",
+  "short_name": "MEST School",
+  "description": "MEST School offers Math, English, Science & Technology learning with documentation, courses, and digital products. Empower your education today.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2563eb",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/mobile-version-mest-header-logo-240.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/favicon.ico",
+      "sizes": "48x48",
+      "type": "image/x-icon"
+    }
+  ],
+  "categories": ["education", "learning", "productivity"],
+  "lang": "en-BD",
+  "dir": "ltr",
+  "scope": "/",
+  "prefer_related_applications": false
+}

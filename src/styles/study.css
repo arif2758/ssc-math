@@ -1,0 +1,552 @@
+/* src/styles/study.css */
+
+/* ===================================
+   NEXTRA NAVBAR CUSTOMIZATION
+   =================================== */
+
+/* ✅ Nextra Navbar Height কমান */
+.nextra-navbar {
+  --nextra-navbar-height: 48px !important;
+}
+
+/* ✅ Navbar container height */
+.nextra-navbar nav {
+  min-height: 48px !important;
+}
+
+.nextra-navbar-blur {
+  border-bottom: none !important;
+  box-shadow: none !important;
+  backdrop-filter: blur(12px);
+}
+
+/* ✅ Logo size কমান */ 
+.nextra-navbar img {
+  height: 36px !important;
+  width: auto !important;
+}
+
+/* ✅ Search input height কমান */
+.nextra-search input {
+  height: 36px !important;
+  padding: 0.5rem 0.75rem !important;
+  font-size: 14px !important;
+}
+
+/* ✅ Search kbd shortcut size */
+.nextra-search kbd {
+  height: 20px !important;
+  font-size: 10px !important;
+  padding: 0 0.375rem !important;
+}
+
+/* ✅ Theme toggle এবং hamburger button size */
+.nextra-navbar button {
+  height: 36px !important;
+  width: 36px !important;
+  padding: 0.5rem !important;
+}
+
+/* ✅ Hamburger menu icon size */
+.nextra-hamburger svg {
+  height: 20px !important;
+  width: 20px !important;
+}
+
+/* ✅ Theme toggle icon size */
+.nextra-navbar .anticon {
+  font-size: 18px !important;
+}
+
+/* ✅ Navbar items gap কমান */
+.nextra-navbar nav {
+  gap: 0.75rem !important;
+  padding-left: max(env(safe-area-inset-left), 1rem) !important;
+  padding-right: max(env(safe-area-inset-right), 1rem) !important;
+}
+
+/* ✅ Content এর top spacing adjust করুন */
+.nextra-content {
+  padding-top: 48px !important;
+}
+
+/* ✅ Mobile responsive */
+@media (max-width: 768px) {
+  .nextra-navbar {
+    --nextra-navbar-height: 48px !important;
+  }
+
+  .nextra-navbar nav {
+    height: 48px !important;
+  }
+
+  .nextra-navbar img {
+    height: 28px !important;
+  }
+
+  .nextra-content {
+    padding-top: 48px !important;
+  }
+}
+
+/* ===================================
+   GLOBAL STUDY CONTAINER
+   =================================== */
+
+.study-container {
+  font-size: 17px;
+}
+
+/* ✅ Math Font Size Optimization */
+.study-container .katex,
+.study-container mjx-container {
+  font-size: 1em !important;
+}
+
+.study-container .katex-display,
+.study-container mjx-container[display="true"] {
+  font-size: 1em !important;
+}
+
+.study-container .nextra-sidebar {
+  font-size: inherit !important;
+}
+
+.study-container .nextra-sidebar * {
+  font-size: inherit !important;
+}
+
+/* ===================================
+   TYPOGRAPHY
+   =================================== */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+thead {
+  letter-spacing: 0.05em;
+  margin-top: 0.5rem;
+}
+
+p,
+ol,
+ul {
+  margin-top: 0.25rem;
+}
+
+/* ===================================
+   BOOKSHELF MDX — BLOCK SPACING
+   (replaces manual <br/> before headings)
+   =================================== */
+
+.study-container .nextra-content table {
+  display: block;
+  width: 100%;
+  margin-top: 0.5rem;
+  margin-bottom: 1.25rem;
+  overflow-x: auto;
+}
+
+.study-container .nextra-content pre {
+  margin-top: 0.5rem;
+  margin-bottom: 1.25rem;
+}
+
+.study-container .nextra-content details {
+  margin-top: 0.5rem;
+  margin-bottom: 1.25rem;
+}
+
+/* Headings after tables, code/mermaid, or common Nextra blocks */
+.study-container .nextra-content table + :is(h1, h2, h3, h4, h5, h6),
+.study-container .nextra-content pre + :is(h1, h2, h3, h4, h5, h6),
+.study-container .nextra-content details + :is(h1, h2, h3, h4, h5, h6),
+.study-container .nextra-content hr + :is(h1, h2, h3, h4, h5, h6),
+.study-container .nextra-content blockquote + :is(h1, h2, h3, h4, h5, h6),
+.study-container .nextra-content > div + :is(h1, h2, h3, h4, h5, h6) {
+  margin-top: 1.35rem !important;
+}
+
+/* Callout / Tabs wrappers (Nextra 4 class prefixes) */
+.study-container .nextra-content :is([class*="callout"], [class*="tabs"], [class*="steps"]) + :is(h1, h2, h3, h4, h5, h6) {
+  margin-top: 1.35rem !important;
+}
+
+/* ✅ Bold text styling */
+strong,
+b {
+  font-weight: 600 !important;
+  color: inherit;
+}
+
+/* ✅ Dark mode এ bold text */
+.dark strong,
+.dark b {
+  font-weight: 600 !important;
+  color: inherit;
+}
+
+/* ✅ MDX content এর মধ্যে bold text */
+.nextra-content strong,
+.nextra-content b {
+  font-weight: 600 !important;
+}
+
+/* ✅ অথবা আরো specific করে */
+article strong,
+article b,
+.prose strong,
+.prose b {
+  font-weight: 600 !important;
+}
+
+/* ✅ List এর মধ্যে bold text */
+li strong,
+li b,
+p strong,
+p b {
+  font-weight: 600 !important;
+}
+
+/* ===================================
+   NAVBAR & SIDEBAR STYLING
+   =================================== */
+
+.nextra-navbar,
+.nextra-mobile-nav {
+  background-color: #f4f8fc;
+  color: black;
+  transition: all 0.3s;
+}
+
+.dark .nextra-navbar,
+.dark .nextra-mobile-nav {
+  background: linear-gradient(to bottom, #121212, #171717);
+  color: white;
+}
+
+/* Sidebar Link Default Styles */
+.nextra-sidebar a {
+  color: #374151;
+  transition: all 0.2s;
+}
+
+.nextra-sidebar a:hover {
+  color: #2563eb;
+  background-color: #dbeafe;
+}
+
+.dark .nextra-sidebar a {
+  color: #d1d5db;
+}
+
+.dark .nextra-sidebar a:hover {
+  color: #60a5fa;
+  background-color: #1f2937;
+}
+
+/* Active class styling */
+li.active a {
+  color: #2563eb;
+  background-color: #dbeafe;
+  font-weight: normal;
+}
+
+.dark li.active a {
+  color: #1874b3;
+  background-color: rgba(96, 165, 250, 0.1);
+  font-weight: normal;
+}
+
+.nextra-sidebar-footer {
+  justify-content: flex-end !important;
+}
+
+button[title="Collapse sidebar"] {
+  margin-left: auto !important;
+}
+
+/* ✅ Navbar এবং Sidebar এর মাঝখানের গ্যাপ তদন্ত ও সমাধান */
+.nextra-navbar {
+  margin-bottom: 0 !important;
+}
+
+/* সাইডবার পজিশন ফিক্স */
+aside.nextra-sidebar,
+.nextra-sidebar,
+.x\:sidebar-container,
+.nextra-sidebar-container {
+  top: 48px !important; /* নেভবার হাইট অনুযায়ী একদম সঠিক পজিশন */
+  padding-top: 0 !important;
+  margin-top: 0 !important;
+}
+
+/* লোগো বা সার্চ স্পেসার (Nextra 4 naming) */
+.x\:search,
+.x\:sidebar-header,
+.nextra-sidebar-container > div:first-child:not(.nextra-sidebar-scroll),
+[class*="sidebar-container"] > div:first-child:not([class*="sidebar-scroll"]) {
+  display: none !important;
+  height: 0 !important;
+}
+
+/* নেভিগেশন স্ক্রল এবং লিস্ট এরিয়া */
+.x\:sidebar-scroll,
+.nextra-sidebar-scroll,
+.nextra-sidebar-scroll > div,
+.nextra-sidebar-scroll ul:first-of-type {
+  padding-top: 0 !important;
+  margin-top: 0 !important;
+}
+
+/* কোনো নির্দিষ্ট হাইট দেওয়া স্পেসার থাকলে তা রিমুভ করুন */
+[class*="sidebar-container"] div[style*="height: 1rem"],
+[class*="sidebar-container"] div[style*="height: 1.5rem"],
+[class*="sidebar-container"] .h-4,
+[class*="sidebar-container"] .h-6 {
+  display: none !important;
+}
+
+/* ===================================
+   SEARCH & THEME
+   =================================== */
+
+/* ✅ Search input focus state */
+.nextra-search input:focus {
+  border: 2px solid #2563eb !important;
+  outline: none !important;
+}
+
+/* Hide Nextra's default theme switch */
+button[title="Change theme"] {
+  display: none !important;
+}
+
+/* ===================================
+   CODE BLOCK CUSTOMIZATION
+   =================================== */
+
+/* Nextra LLM Copy/Options container hide (Safe Version) */
+div.x\:inline-flex.nextra-border.x\:float-end {
+  display: none !important;
+}
+
+/* ===================================
+   SMOOTH SCROLLING
+   =================================== */
+
+/* ✅ Smooth scrolling globally */
+html {
+  scroll-behavior: smooth;
+}
+
+/* ✅ Smooth scroll for content area */
+.nextra-content {
+  scroll-behavior: smooth;
+}
+
+/* ===================================
+   VIRTUOSO SCROLLING
+   =================================== */
+
+/* ✅ Virtuoso scroller - smooth behavior */
+.virtuoso-scroller {
+  scroll-behavior: smooth !important;
+}
+
+/* ✅ Custom scrollbar for virtuoso (optional - thin style) */
+.virtuoso-scroller::-webkit-scrollbar {
+  width: 6px;
+}
+
+.virtuoso-scroller::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.virtuoso-scroller::-webkit-scrollbar-thumb {
+  background: rgba(59, 130, 246, 0.3);
+  border-radius: 3px;
+  transition: background 0.3s;
+}
+
+.virtuoso-scroller::-webkit-scrollbar-thumb:hover {
+  background: rgba(59, 130, 246, 0.5);
+}
+
+.dark .virtuoso-scroller::-webkit-scrollbar-thumb {
+  background: rgba(96, 165, 250, 0.3);
+}
+
+.dark .virtuoso-scroller::-webkit-scrollbar-thumb:hover {
+  background: rgba(96, 165, 250, 0.5);
+}
+
+/* ===================================
+   DETAILS & SUMMARY (Math Problems)
+   =================================== */
+
+/* ✅ Details custom styling */
+.details-custom {
+  margin-top: calc(var(--x-spacing) * 4);
+  border-radius: var(--x-radius-sm);
+  border: 1px solid;
+  border-color: var(--x-color-gray-200);
+  background-color: var(--x-color-white);
+  padding: calc(var(--x-spacing) * 2);
+  box-shadow:
+    0 1px 3px 0 rgba(0, 0, 0, 0.1),
+    0 1px 2px -1px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.dark .details-custom {
+  border-color: var(--x-color-neutral-800);
+  background-color: var(--x-color-neutral-900);
+}
+
+
+/* ✅ Summary custom styling */
+.summary-custom {
+  cursor: pointer;
+  user-select: none;
+  border-radius: var(--x-radius-sm);
+  list-style: none;
+  padding: calc(var(--x-spacing) * 2);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  display: block !important;
+}
+
+.summary-custom::-webkit-details-marker {
+  display: none;
+}
+
+.summary-custom:hover {
+  background-color: var(--x-color-gray-100);
+}
+
+.dark .summary-custom:hover {
+  background-color: var(--x-color-neutral-800);
+}
+
+.summary-rest-lines > div {
+  margin-top: 0.125rem;
+}
+
+/* ✅ Arrow icon styling */
+.arrow-icon {
+  display: inline-block;
+  flex-shrink: 0;
+  transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  margin-top: 2px;
+  margin-right: 0.2rem;
+  width: 22px;
+  height: 22px;
+}
+.arrow-icon path {
+  stroke-width: 1.7;
+}
+
+/* ✅ শুধু direct child এর arrow rotate হবে */
+details[open] > summary > .summary-first-line > .arrow-icon {
+  transform: rotate(90deg);
+}
+
+/* ✅ Details content animation */
+.details-content {
+  padding-top: calc(var(--x-spacing) * 2);
+  opacity: 0;
+  max-height: 0;
+  overflow: hidden;
+  transition:
+    opacity 0.4s cubic-bezier(0.4, 0, 0.2, 1),
+    max-height 0.4s cubic-bezier(0.4, 0, 0.2, 1),
+    padding 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+details[open] > .details-content {
+  opacity: 1;
+  max-height: 10000px;
+  padding-top: calc(var(--x-spacing) * 2);
+}
+
+details {
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+
+
+
+/* ===================================
+   UTILITIES
+   =================================== */
+
+/* Fallback for CSS variables if not defined */
+:root {
+  --x-spacing: 0.25rem;
+  --x-radius-sm: 0.375rem;
+  --x-color-gray-100: #f3f4f6;
+  --x-color-gray-200: #e5e7eb;
+  --x-color-white: #ffffff;
+  --x-color-neutral-800: #262626;
+  --x-color-neutral-900: #171717;
+}
+
+/* ===================================
+   MDX <details>/<summary> ARROW FIX
+   (Inspired by MathViewer style)
+   =================================== */
+
+/* Target MDX details, ignoring MathViewer details */
+details:not(.details-custom) > summary {
+  display: block !important; /* Overrides Nextra's flex layout */
+  list-style: none !important;
+}
+
+/* Make Nextra's inner h3 inline so text wraps exactly under the arrow */
+details:not(.details-custom) > summary > h3 {
+  display: inline !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+/* If MDX wraps the text in a <p>, it forces a line break. Make the first <p> inline! */
+details:not(.details-custom) > summary > h3 > p:first-child {
+  display: inline !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+/* Style Nextra's arrow svg to match MathViewer */
+details:not(.details-custom) > summary > svg:first-child {
+  display: inline-block !important;
+  margin-left: 0 !important; /* remove Nextra's default left margin */
+  margin-right: 0.4em !important;
+  vertical-align: middle !important;
+  position: relative;
+  top: -1px;
+}
+
+/* Fix nested table responsiveness inside details */
+details:not(.details-custom) {
+  overflow: visible !important; /* Nextra defaults to overflow: hidden */
+  max-width: 100% !important;
+}
+
+/* Prevent CSS Grid blowout in Nextra's Collapse component which causes mobile overflow */
+details:not(.details-custom) > div,
+details:not(.details-custom) > div > * {
+  min-width: 0 !important;
+}
+
+details:not(.details-custom) table {
+  display: block !important;
+  max-width: 100% !important;
+  overflow-x: auto !important;
+  -webkit-overflow-scrolling: touch !important;
+  margin-top: 0.5rem !important; /* Spacing since h3 is inline */
+  margin-bottom: 0.5rem !important;
+}

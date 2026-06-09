@@ -1,0 +1,121 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* ===================================
+   FONT SYSTEM
+   =================================== */
+
+:root {
+  --x-font-sans: var(--font-geist-sans), var(--font-noto-bengali),
+    ui-sans-serif, system-ui, sans-serif !important;
+  --x-font-mono: var(--font-geist-mono), monospace !important;
+}
+
+/* Default app font
+   Keep this broad because Nextra / third-party UI may override fonts otherwise */
+body,
+body * {
+  font-family: var(--font-geist-sans), var(--font-noto-bengali),
+    system-ui, sans-serif;
+}
+
+/* Bengali-first text */
+:lang(bn),
+[lang="bn"],
+.bn {
+  font-family: var(--font-noto-bengali), "Noto Sans Bengali",
+    sans-serif !important;
+}
+
+/* Preserve monospace elements */
+code,
+pre,
+kbd,
+samp,
+tt {
+  font-family: var(--font-geist-mono), monospace !important;
+}
+
+/* ===================================
+   TAILWIND THEME TOKENS
+   =================================== */
+
+@theme {
+  --font-sans: var(--font-geist-sans), var(--font-noto-bengali),
+    system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), monospace;
+
+  --animate-fade-in-up: fadeInUp 0.8s ease-out forwards;
+
+  @keyframes fadeInUp {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  /* Custom Colors */
+  --color-mest-amber-6: #d97706;
+  --color-mest-amber-7: #b45309;
+  --color-mest-blue-6: #2563eb;
+  --color-mest-blue-7: #1d4ed8;
+  --color-mest-teal-6: #0d9488;
+  --color-mest-teal-7: #0f766e;
+  --color-mest-gray-1: #f3f4f6;
+}
+
+/* ===================================
+   TEXT EFFECTS
+   =================================== */
+
+/* Hero title gradient text */
+.gradient-text {
+  background: linear-gradient(
+    180deg,
+    #395e53 0%,
+    #001008 40%,
+    #000000 50%,
+    #001008 60%,
+    #395e53 100%
+  );
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.1);
+}
+
+/* Dark mode gradient */
+.dark .gradient-text {
+  background: linear-gradient(
+    180deg,
+    #8ee8cf 0%,
+    #e9fff7 40%,
+    #ffffff 50%,
+    #e9fff7 60%,
+    #8ee8cf 100%
+  );
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.1);
+}
+
+/* ===================================
+   UTILITIES
+   =================================== */
+
+/* Hide scrollbar for Chrome, Safari and Opera */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Hide scrollbar for IE, Edge and Firefox */
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
